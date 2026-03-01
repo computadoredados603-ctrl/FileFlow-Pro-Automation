@@ -16,4 +16,3 @@ O **FileFlow Pro** é uma solução de desktop robusta e intuitiva para organiza
 ## 🚀 Como Executar
 1. Instale as dependências:
    ```bash
-   pip install customtkinter
